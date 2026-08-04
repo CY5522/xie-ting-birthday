@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#eef4fb">
+    <title>相册 · CY &amp; XT</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="sky-page">
+
+    <div class="sky-bg" aria-hidden="true">
+        <div class="spot spot-1"></div>
+        <div class="spot spot-2"></div>
+        <div class="spot spot-3"></div>
+        <div class="spot spot-4"></div>
+        <div class="spot spot-5"></div>
+        <span class="star star-1">✦</span>
+        <span class="star star-2">✦</span>
+        <span class="star star-3">✦</span>
+        <span class="star star-4">✦</span>
+        <span class="star star-5">✦</span>
+        <span class="star star-6">✦</span>
+        <span class="heart heart-1">♥</span>
+        <span class="heart heart-2">♥</span>
+        <span class="heart heart-3">♥</span>
+    </div>
+
+    <audio id="bgMusic" loop preload="none">
+        <source src="./audio/music.mp3" type="audio/mpeg">
+    </audio>
+    <button class="music-btn" id="musicBtn" aria-label="播放/暂停音乐">
+        <i>♪</i>
+    </button>
+
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="./index.html">首页</a>
+            <a href="./birthday.html">生日祝福</a>
+            <a href="./timeline.html">时间轴</a>
+            <a href="./gallery.html">相册</a>
+            <a href="./letter.html">留言信</a>
+        </div>
+    </nav>
+
+    <section>
+        <div class="gallery-wrap">
+            <h2 class="section-title up-fade">相册</h2>
+            <p class="section-sub up-fade">定格每一个温柔的瞬间 · 点击放大</p>
+
+            <div class="gallery-grid">
+                <div class="photo up-fade">
+                    <img src="./img/photo1.jpg.jpg" alt="回忆 1">
+                    <div class="photo-caption">初次见面那天</div>
+                </div>
+
+                <div class="photo up-fade">
+                    <img src="./img/photo2.jpg.jpg" alt="回忆 2">
+                    <div class="photo-caption">一起吃的第一顿饭</div>
+                </div>
+
+                <div class="photo up-fade">
+                    <img src="./img/photo3.jpg.jpg" alt="回忆 3">
+                    <div class="photo-caption">一起建好的第一个 Minecraft 房子</div>
+                </div>
+
+                <div class="photo up-fade">
+                    <img src="./img/photo4.jpg.jpg" alt="回忆 4">
+                    <div class="photo-caption">一次漫无目的的散步</div>
+                </div>
+
+                <div class="photo up-fade">
+                    <img src="./img/photo5.jpg.jpg" alt="回忆 5">
+                    <div class="photo-caption">我们一起看过的晚霞</div>
+                </div>
+
+                <div class="photo up-fade">
+                    <img src="./img/photo6.jpg.jpg" alt="回忆 6">
+                    <div class="photo-caption">未来还有很多照片</div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 24px;" class="up-fade">
+                <a href="./birthday.html" class="btn primary">回到生日祝福 →</a>
+                <a href="./index.html" class="btn">回到首页</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true"></div>
+
+    <footer class="footer">
+        <p>© CY &amp; XT · 照片会老，故事不老</p>
+    </footer>
+
+    <script src="./js/common.js"></script>
+</body>
+</html>

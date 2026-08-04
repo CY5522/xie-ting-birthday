@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#fdf8f2">
+    <title>留言信 · CY 写给 XT</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <style>
+        .letter-page {
+            padding: 60px 24px 100px;
+            position: relative;
+            z-index: 1;
+            max-width: 640px;
+            margin: 0 auto;
+        }
+        .letter-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid var(--line);
+        }
+        .letter-header .title {
+            font-size: 28px;
+            color: var(--accent);
+            letter-spacing: 0.15em;
+            margin: 0 0 8px;
+        }
+        .letter-header .subtitle {
+            color: var(--soft);
+            font-size: 14px;
+            margin: 0;
+        }
+        .letter-header .deco-line {
+            width: 80px;
+            height: 1px;
+            background: var(--accent-2);
+            margin: 20px auto;
+        }
+        .letter-body {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 36px 32px;
+            box-shadow: var(--shadow-sm);
+            color: var(--deep);
+            line-height: 2.1;
+            font-size: 15px;
+            white-space: pre-wrap;
+        }
+        .letter-body p {
+            margin: 0 0 20px;
+            text-indent: 2em;
+        }
+        .letter-body .no-indent {
+            text-indent: 0;
+        }
+        .letter-greeting {
+            font-size: 18px;
+            color: var(--accent);
+            margin-bottom: 24px !important;
+            text-indent: 0 !important;
+            letter-spacing: 0.05em;
+        }
+        .letter-closing {
+            text-align: right;
+            margin-top: 32px !important;
+            padding-top: 24px;
+            border-top: 1px dashed var(--line);
+            text-indent: 0 !important;
+        }
+        .letter-closing .sign {
+            color: var(--accent);
+            font-size: 16px;
+            letter-spacing: 0.15em;
+            margin-top: 12px;
+        }
+        .letter-highlight {
+            background: linear-gradient(transparent 60%, var(--accent-3) 60%);
+            padding: 0 2px;
+        }
+        .letter-section-title {
+            text-align: center;
+            color: var(--accent);
+            font-size: 16px;
+            letter-spacing: 0.2em;
+            margin: 32px 0 24px !important;
+            text-indent: 0 !important;
+        }
+        .letter-nav-back {
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body class="sky-page">
+
+    <div class="sky-bg" aria-hidden="true">
+        <div class="spot spot-1"></div>
+        <div class="spot spot-2"></div>
+        <div class="spot spot-3"></div>
+        <div class="spot spot-4"></div>
+        <div class="spot spot-5"></div>
+        <span class="star star-1">✦</span>
+        <span class="star star-2">✦</span>
+        <span class="star star-3">✦</span>
+        <span class="star star-4">✦</span>
+        <span class="star star-5">✦</span>
+        <span class="star star-6">✦</span>
+        <span class="heart heart-1">♥</span>
+        <span class="heart heart-2">♥</span>
+        <span class="heart heart-3">♥</span>
+    </div>
+
+    <audio id="bgMusic" loop preload="none">
+        <source src="./audio/music.mp3" type="audio/mpeg">
+    </audio>
+    <button class="music-btn" id="musicBtn" aria-label="播放/暂停音乐">
+        <i>♪</i>
+    </button>
+
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="./index.html">首页</a>
+            <a href="./birthday.html">生日祝福</a>
+            <a href="./timeline.html">时间轴</a>
+            <a href="./gallery.html">相册</a>
+            <a href="./letter.html">留言信</a>
+        </div>
+    </nav>
+
+    <main class="letter-page">
+
+        <div class="letter-header up-fade">
+            <h1 class="title">致 谢婷 · 生辰书</h1>
+            <p class="subtitle">写于 2026 年 8 月 · 你的十九岁生日</p>
+            <div class="deco-line"></div>
+            <p style="color: var(--accent); font-size: 20px; letter-spacing: 0.1em; margin: 0;">♥ ♥ ♥</p>
+        </div>
+
+        <article class="letter-body up-fade">
+
+            <p class="letter-greeting">亲爱的婷宝：</p>
+
+            <p>怎么样呀，看到这个网站开不开心？今天呢是我小宝宝的生日嘿嘿，这个网站很早就开始搭了哈哈，借助了一些 AI 工具，处理了一些问题，到今天终于可以看了哈哈哈，我爱你谢婷。</p>
+
+            <p>这个假期你又和我闹分手，我没办法才给你讲那个事情的，我深爱的人不允许不见到我的面就跑掉，你忍心看我天天吃忘情牛肉面去吗呜呜。小宝宝，今天你过生日呢，这里有一个小红包，你收了吧，加在这里面还挺麻烦的，我这几天也学习了好多代码知识，我也很高兴。你过生日我不在你旁边，这些话没办法当面给你说，对不起，下个生日我一定在你身边。</p>
+
+            <p class="letter-section-title">—— 关于我们的开端 ——</p>
+
+            <p>咱的开端确实很猝不及防，裹挟着许多不够理智的莽撞。最开始的我满心戒备，反复揣测这份感情的归宿，习惯性提前做好会被抛下的准备。咱有过好多争执，无数次咱俩都被惹得红温。可就算吵到两个人爆炸，那些脱口而出的分手，从来不是真实想法，那都是气话。吵完之后，你还是会接起我的视频，愿意跟我讲好多好多事，带我去看西峰的每个角落，走在路上依旧会紧紧攥住我的手。</p>
+
+            <p class="letter-section-title">—— 关于遇见你之前的我 ——</p>
+
+            <p>遇见你之前，我长久困在自己满身的伤痕里。压抑的过往，数不清的自我拉扯，无数个濒临崩溃的夜晚，我早已习惯把痛苦伪装成玩笑说出口，很少有人能看穿玩笑之下埋藏的窒息与绝望。太多人只想拥抱光鲜完好的我，不愿触碰我泥泞狼狈的那一部分。所有人都期待我理智、坚强，却少有人看见我也会恐惧，也会害怕独自坠入深渊。</p>
+
+            <p>我曾经把自己满目疮痍的过去摊开在你面前，不是为博取你的怜悯，不是要你开导我如何自救。我只是希望有一个人可以读懂我所有敏感、矛盾、偏执，究竟是如何一步步造就了今天的我。而你听懂了这份藏在文字之下的脆弱。在我自我沉沦、不断内耗的灰暗阶段，你没有转身离去，也没有急于改变我，只是安安静静陪在我左右，牺牲自己的时间和温度温暖一个白银小伙，全盘接纳我光明与阴暗交织的全部模样。在你面前我不必伪装无坚不摧，能够卸下所有铠甲，展露我不成熟、时常伤人的缺点。<span class="letter-highlight">这份懂得，是我此生何其难得的馈赠。</span></p>
+
+            <p class="letter-section-title">—— 关于我犯过的错 ——</p>
+
+            <p>每每想起，我内心满是沉重的自责。我们跨越了亲密的界限，而你是第一次经历这些。很多时候我只顾沉溺情绪与爱意，却忽略了你的身体所要承受的负担。你身体第一次出现异常感染的时候，我那个态度我都恨不得我直接死掉，不明原因的腹痛、断断续续异常出血的那些日子，一想到你独自承受生理上的惶恐、不安，默默忍耐身体的难受，我就无比愧疚。这份伤害本不该由你来承担，是我的懵懂、考虑不周，让你平白承受了身体与心理双重煎熬。我本该足够细心、足够克制，好好护着你的身心，可我做得远远不够。我一直记着这件事，也一直为此反省自己，我不会再做危险的事情了，每次做完之后咱们好好检查一下。每一次都是。</p>
+
+            <p>我心里清楚，很多时候源于我的愚钝、固执，还有过往刻下的思维惯性，一次次带你委屈，让你掉眼泪。我没办法一瞬间变成完美无缺的恋人，思虑太重，总是胡思乱想，无形中给你增添负担。我始终在学着怎么好好去爱你。我牢牢记下你的喜好与厌恶，记着你的生活习惯，记着你心里的底线与边界，记着你毫无保留交付于我的温柔。也时刻谨记要留意你的身体状态，但凡你有一点不舒服，别自己硬扛，一定要第一时间告诉我，咱一起解决奥宝宝。</p>
+
+            <p class="letter-section-title">—— 关于你让我变成了更好的人 ——</p>
+
+            <p>从前的我总站在局外剖析爱情，热衷于空想与思辨。是遇见你，才让我落地到真实的烟火人间。我终于拥有一件想要拼尽全力做好的事，那就是和你好好走下去。我不再寄希望于玄学去预判命运，慢慢明白缘分从不是上天写好的剧本，是两个人互相包容，拼尽真心一点点经营出来的。</p>
+
+            <p>我常常也会惶恐，我并不能笃定我们就一定可以走到最后的终点。未来有太多未知，谁也说不准前路还会有多少人多少事。可即便结局尚不可知，我愿意拿出我所能拥有的一切，去奔赴一个属于我们的美好结局。我多想把我们之间所有不开心、所有刺伤彼此的片段尽数抹去，干干净净，重新开始。我无比想要就这样一辈子，长久的陪在你的身边。</p>
+
+            <p class="letter-section-title">—— 生日祝福 ——</p>
+
+            <p><span class="letter-highlight">生日快乐，我的谢婷。</span></p>
+
+            <p>新的一岁，少一点内耗，少一点疲惫，身体无病痛折磨，平安舒展。想要的慢慢奔赴，不想要的勇敢拒绝。永远做你自己，世间风雨，我会挡在你的身前，绝不允许任何人欺负我的宝。</p>
+
+            <p>我不奢望往后的路途一帆风顺，往后依旧会有分歧，会有情绪冲撞。但如今的我已经不再惧怕未知。只要身边是你，万般坎坷都有了坚持下去的重量。</p>
+
+            <p>我们不做故事里生离死别的恋人，就做麦田之中彼此守望的两个人。期待来日可以一同站上游轮等候海上落日，踏遍一座又一座城市的街巷，去见识世间无数平凡又滚烫的风景。我会不断修正自己身上伤人的部分，让自己变得更好，瘦下来，强壮起来，少让你落泪，把我全部的爱与真诚通通交付给你。</p>
+
+            <p>我不谈虚无缥缈的来世，我只握紧触手可及的当下。只要你还愿意，我就会牢牢牵住你的手，陪你度过一个又一个生辰，岁岁朝夕，一辈子都不放开。</p>
+
+            <p class="letter-closing">
+                谢谢你全心全意来爱我，而我，也同样滚烫、毫无保留地爱着你。
+                <span class="sign">—— 爱你的 CY</span>
+            </p>
+
+        </article>
+
+        <div class="letter-nav-back">
+            <a href="./birthday.html" class="btn primary">回到生日祝福 →</a>
+            <a href="./index.html" class="btn">回到首页</a>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>© CY &amp; XT · 这是一封只写给你的信</p>
+    </footer>
+
+    <script src="./js/common.js"></script>
+</body>
+</html>

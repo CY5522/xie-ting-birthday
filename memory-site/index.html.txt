@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我们的纪念 | 始于2026.03.08</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        main: '#f8f8f8',
+                        graySoft: '#949494',
+                        grayDeep: '#595959',
+                        line: '#e7e7e7'
+                    },
+                    fontFamily: {
+                        lyric: ['"Noto Serif SC"', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-fade {
+                animation: fadeIn 1.4s ease-in-out;
+            }
+            .up-fade {
+                animation: upFade 1s ease-out;
+            }
+            .type-text::after {
+                content: '';
+                animation: blink 1s infinite;
+            }
+        }
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+        @keyframes upFade {
+            from {opacity:0; transform: translateY(24px);}
+            to {opacity:1; transform: translateY(0);}
+        }
+        @keyframes blink {
+            0%,100% {opacity:1}
+            50% {opacity:0}
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d1d1d1;
+            border-radius: 3px;
+        }
+        .chat-block{
+            max-height: 60vh;
+            overflow-y:auto;
+        }
+    </style>
+</head>
+<body class="bg-main text-grayDeep font-lyric">
+    <!-- 背景音乐控件 -->
+    <div class="fixed right-5 bottom-5 z-50 bg-white shadow-md rounded-full w-11 h-11 flex items-center justify-center cursor-pointer hover:shadow-lg transition" id="audioBtn">
+        <i class="fa fa-music text-graySoft"></i>
+    </div>
+    <audio id="bgMusic" loop preload="none">
+        <!-- 替换为你的轻音乐链接，建议温柔纯音乐 -->
+        <source src="music.mp3" type="audio/mpeg">
+    
+
+    <!-- 导航栏 -->
+    <nav class="sticky top-0 bg-white/80 backdrop-blur-sm shadow-sm z-40">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex flex-wrap justify-center gap-x-6 md:gap-x-10 text-sm text-graySoft">
+            <a href="#home" class="hover:text-grayDeep transition">首页</a>
+            <a href="#countdown" class="hover:text-grayDeep transition">相遇倒计时</a>
+            <a href="#timeline" class="hover:text-grayDeep transition">时间轴</a>
+            <a href="#gallery" class="hover:text-grayDeep transition">相册</a>
+            <a href="#chat" class="hover:text-grayDeep transition">聊天记录</a>
+            <a href="#letter" class="hover:text-grayDeep transition">留言信</a>
+        </div>
+    </nav>
+
+    <!-- 首页 -->
+    <section id="home" class="min-h-screen flex flex-col justify-center items-center px-6 text-fade">
+        <p class="text-graySoft mb-3 tracking-widest text-sm">MEMORIAL PAGE</p>
+        <h1 class="text-[clamp(2rem,6vw,3.2rem)] mb-6 text-center">我们的故事</h1>
+        <p class="text-graySoft mb-2">始于 · 2026年03月08日</p>
+        <div class="my-10 w-16 h-[1px] bg-line"></div>
+        <p class="max-w-lg text-center leading-loose text-graySoft">
+            人海相逢，难得心意相通。<br>
+            收集所有细碎对话、瞬间与温柔，<br>
+            留作漫长岁月里长久的凭证。
+        </p>
+        <a href="#countdown" class="mt-12 text-graySoft hover:text-grayDeep transition">
+            <i class="fa fa-angle-down text-xl animate-bounce"></i>
+        </a>
+    </section>
+
+    <!-- 相遇倒计时模块 -->
+    <section id="countdown" class="py-24 px-6 up-fade">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-2xl mb-2">距离初次相遇</h2>
+            <p class="text-graySoft mb-10">2026.03.08</p>
+            <div class="flex justify-center gap-4 md:gap-8 flex-wrap">
+                <div class="w-20 md:w-28 py-4 bg-white shadow-sm rounded-lg">
+                    <div class="text-2xl md:text-3xl" id="dayBox">0000</div>
+                    <span class="text-xs text-graySoft">天</span>
+                </div>
+                <div class="w-20 md:w-28 py-4 bg-white shadow-sm rounded-lg">
+                    <div class="text-2xl md:text-3xl" id="hourBox">00</div>
+                    <span class="text-xs text-graySoft">时</span>
+                </div>
+                <div class="w-20 md:w-28 py-4 bg-white shadow-sm rounded-lg">
+                    <div class="text-2xl md:text-3xl" id="minBox">00</div>
+                    <span class="text-xs text-graySoft">分</span>
+                </div>
+                <div class="w-20 md:w-28 py-4 bg-white shadow-sm rounded-lg">
+                    <div class="text-2xl md:text-3xl" id="secBox">00</div>
+                    <span class="text-xs text-graySoft">秒</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 时间轴 -->
+    <section id="timeline" class="py-24 px-6 bg-white">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-2xl text-center mb-2">重要时刻</h2>
+            <p class="text-graySoft text-center mb-14">时光里的节点</p>
+
+            <div class="border-l border-line pl-6 space-y-12 ml-2">
+                <!-- 你自行增删时间事件 -->
+                <div>
+                    <p class="text-graySoft text-sm">2026.03.08</p>
+                    <h3 class="text-lg mt-1">初次相遇</h3>
+                    <p class="text-graySoft mt-2 leading-relaxed">故事正式开始的那一天。</p>
+                </div>
+                <div>
+                    <p class="text-graySoft text-sm">待补充日期</p>
+                    <h3 class="text-lg mt-1">重要事件1</h3>
+                    <p class="text-graySoft mt-2 leading-relaxed">在这里填写回忆文字</p>
+                </div>
+                <div>
+                    <p class="text-graySoft text-sm">待补充日期</p>
+                    <h3 class="text-lg mt-1">重要事件2</h3>
+                    <p class="text-graySoft mt-2 leading-relaxed">在这里填写回忆文字</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 相册区域 -->
+    <section id="gallery" class="py-24 px-6">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-2xl text-center mb-2">相册</h2>
+            <p class="text-graySoft text-center mb-14">定格短暂瞬间</p>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                <!-- 将src替换成图片路径，本地部署直接放图片文件夹 -->
+                <div class="aspect-[4/3] bg-white shadow-sm rounded overflow-hidden">
+                    <img src="img/photo1.jpg" alt="回忆照片" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="aspect-[4/3] bg-white shadow-sm rounded overflow-hidden">
+                    <img src="img/photo2.jpg" alt="回忆照片" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="aspect-[4/3] bg-white shadow-sm rounded overflow-hidden">
+                    <img src="img/photo3.jpg" alt="回忆照片" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="aspect-[4/3] bg-white shadow-sm rounded overflow-hidden">
+                    <img src="img/photo4.jpg" alt="回忆照片" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="aspect-[4/3] bg-white shadow-sm rounded overflow-hidden">
+                    <img src="img/photo5.jpg" alt="回忆照片" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="aspect-[4/3] bg-white shadow-sm rounded overflow-hidden">
+                    <img src="img/photo6.jpg" alt="回忆照片" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聊天记录展区【核心板块】 -->
+    <section id="chat" class="py-24 px-6 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl text-center mb-2">对话存档</h2>
+            <p class="text-graySoft text-center mb-10">那些日夜交谈的字句</p>
+            <div class="bg-main rounded-lg shadow-sm p-6 chat-block">
+                <div id="chatContent">
+                    <!-- 【重点说明】490MB文本不要直接粘贴在这里！！ -->
+                    <!-- 方案：分割txt文档，编写分页加载脚本，防止浏览器崩溃 -->
+                    <p class="text-graySoft text-center py-10">聊天记录分页加载区域<br>后续导入分割后的对话文本</p>
+                </div>
+                <div class="flex justify-center gap-4 mt-6">
+                    <button class="px-4 py-2 border border-line rounded hover:bg-gray-100 transition" id="prevPage">上一页</button>
+                    <span class="text-graySoft flex items-center">第 <span id="pageNum">1</span> 页</span>
+                    <button class="px-4 py-2 border border-line rounded hover:bg-gray-100 transition" id="nextPage">下一页</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 留言信件板块 -->
+    <section id="letter" class="py-24 px-6">
+        <div class="max-w-2xl mx-auto text-center">
+            <h2 class="text-2xl mb-2">留给彼此的话</h2>
+            <p class="text-graySoft mb-10">一封慢慢写的信</p>
+            <div class="bg-white p-8 rounded-lg shadow-sm text-left">
+                <p class="leading-loose text-graySoft whitespace-pre-line">
+在这里写下想对彼此长久诉说的文字。
+可以是期许，感慨，或是没有说出口的心里话。
+
+长路漫漫，愿我们持续相伴。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="py-10 text-center text-xs text-graySoft border-t border-line">
+        <p>始于 2026.03.08 · 私人纪念站点</p>
+    </footer>
+
+<script>
+    // 背景音乐切换
+    const audioBtn = document.getElementById('audioBtn');
+    const audio = document.getElementById('bgMusic');
+    let musicPlay = false;
+    audioBtn.onclick = ()=>{
+        if(!musicPlay){
+            audio.play();
+            audioBtn.innerHTML = '<i class="fa fa-volume-up text-graySoft"></i>';
+        }else{
+            audio.pause();
+            audioBtn.innerHTML = '<i class="fa fa-music text-graySoft"></i>';
+        }
+        musicPlay = !musicPlay;
+    }
+
+    // 倒计时脚本 基准时间：2026-03-08
+    function countDown(){
+        const start = new Date('2026-03-08 00:00:00').getTime();
+        const now = new Date().getTime();
+        let diff = now - start;
+        if(diff <0) diff = 0;
+        const day = Math.floor(diff / (1000*60*60*24));
+        const hour = Math.floor((diff %(1000*60*60*24)) / (1000*60*60));
+        const min = Math.floor((diff %(1000*60*60)) / (1000*60));
+        const sec = Math.floor((diff %(1000*60)) / 1000);
+
+        document.getElementById('dayBox').innerText = String(day).padStart(4,'0');
+        document.getElementById('hourBox').innerText = String(hour).padStart(2,'0');
+        document.getElementById('minBox').innerText = String(min).padStart(2,'0');
+        document.getElementById('secBox').innerText = String(sec).padStart(2,'0');
+    }
+    countDown();
+    setInterval(countDown,1000);
+
+    // 聊天分页基础逻辑（后续批量导入文本再完善）
+    let currentPage = 1;
+    document.getElementById('prevPage').onclick = ()=>{
+        if(currentPage>1){
+            currentPage--;
+            document.getElementById('pageNum').innerText = currentPage;
+            // loadChat(currentPage);
+        }
+    }
+    document.getElementById('nextPage').onclick = ()=>{
+        currentPage++;
+        document.getElementById('pageNum').innerText = currentPage;
+        // loadChat(currentPage);
+    }
+
+    // 滚动渐显动画简易触发
+    const observer = new IntersectionObserver((entries)=>{
+        entries.forEach(item=>{
+            if(item.isIntersecting){
+                item.target.classList.add('up-fade')
+            }
+        })
+    },{threshold:0.1})
+    document.querySelectorAll('section').forEach(sec=>observer.observe(sec))
+</script>
+</body>
+</html>
